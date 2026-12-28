@@ -1,0 +1,2 @@
+﻿shot_id,first_frame,last_frame_inclusive,fps,seconds,resolution,camera,master,subject,movement,audio
+S01,1,336,24,14.000,1280x720,Orbit / 64 mm,04_render/F_%04d.png,无线耳机,从触控圆盘走向双耳与充电盒，回看塞头、触点及磨砂内衬。,06_audio/Sound.wav

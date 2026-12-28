@@ -1,0 +1,207 @@
+{
+  "structural_checks": "pass",
+  "scope": "Media integrity. No visual or listening approval.",
+  "png": {
+    "frames": 336,
+    "first": "F_0001.png",
+    "last": "F_0336.png",
+    "format": "1280x720 RGB16",
+    "bytes": 977768135,
+    "chunks_crc_verified": 124704,
+    "unique_file_hashes": 336,
+    "sha256_of_ordered_binary_sha256s": "ad196eddad2d528355202fc9ec9b497a7d6932d0dd20f3dec118eb1a6cfff553"
+  },
+  "silent": {
+    "codec": "h264",
+    "size": [
+      1280,
+      720
+    ],
+    "pixel_format": "yuv420p",
+    "fps": 24,
+    "video_packets": 336,
+    "first_pts_s": 0,
+    "last_pts_s": 13.958333333,
+    "end_s": 14,
+    "all_pts_exact": true,
+    "audio_streams": 0,
+    "sha256_of_ordered_binary_packet_sha256s": "b97c895d8b3e017e72a4e27be8368770d3024c80033a5925a7c57b9ae105e036",
+    "codec_config": "SHA256:6cac52b30123c375479611553a7a3ef7c7940b8a7be1e601f941d9535527ad70",
+    "frames_decoded": 336,
+    "decoded_yuv420p_sha256": "8782c055baed8ae206421e0342a5856c78e1776044851b74b54a135260a76d60",
+    "motion": {
+      "metric": "mean absolute adjacent decoded Y difference, 8-bit codes",
+      "transitions": 335,
+      "p50_p95_p99": [
+        2.872989,
+        4.490169,
+        4.723502
+      ],
+      "largest_from_to_mad": [
+        [
+          263,
+          264,
+          4.753921
+        ],
+        [
+          262,
+          263,
+          4.750413
+        ],
+        [
+          261,
+          262,
+          4.743733
+        ],
+        [
+          264,
+          265,
+          4.72526
+        ],
+        [
+          260,
+          261,
+          4.720089
+        ]
+      ],
+      "unchanged_luma_end_frames": [],
+      "interpretation": "Review candidates only. A bright sweep can also raise MAD."
+    }
+  },
+  "sound": {
+    "codec": "h264",
+    "size": [
+      1280,
+      720
+    ],
+    "pixel_format": "yuv420p",
+    "fps": 24,
+    "video_packets": 336,
+    "first_pts_s": 0,
+    "last_pts_s": 13.958333333,
+    "end_s": 14,
+    "all_pts_exact": true,
+    "audio_streams": 1,
+    "sha256_of_ordered_binary_packet_sha256s": "b97c895d8b3e017e72a4e27be8368770d3024c80033a5925a7c57b9ae105e036",
+    "codec_config": "SHA256:6cac52b30123c375479611553a7a3ef7c7940b8a7be1e601f941d9535527ad70",
+    "frames_decoded": 336,
+    "decoded_yuv420p_sha256": "8782c055baed8ae206421e0342a5856c78e1776044851b74b54a135260a76d60",
+    "audio": {
+      "codec": "aac",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_s": 14.0,
+      "decoded_samples_per_channel": 672768,
+      "trailing_samples_outside_timeline": 768,
+      "sample_peak": 0.53196931,
+      "sample_peak_dBFS": -5.4823,
+      "samples_abs_ge_1": 0,
+      "first_last_10ms_peak": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "masters_identical_video_packets_timing_config_and_decoded_yuv420p": true,
+  "preview": {
+    "codec": "h264",
+    "size": [
+      640,
+      360
+    ],
+    "pixel_format": "yuv420p",
+    "fps": 24,
+    "video_packets": 336,
+    "first_pts_s": 0,
+    "last_pts_s": 13.958333333,
+    "end_s": 14,
+    "all_pts_exact": true,
+    "audio_streams": 0,
+    "sha256_of_ordered_binary_packet_sha256s": "a14427104fb9485637324e5c6e8107a5eadd48af03579cc9e85145198e9f9fb2",
+    "codec_config": "SHA256:ada42c44c758d8cb3f8b6b4f40c423b4715043efa052442f449b2022ba0b0a5f",
+    "frames_decoded": 336,
+    "decoded_yuv420p_sha256": "dc2170921eaa2df0502469d328bf998c32d2abcde136db797d573022144a9e12"
+  },
+  "wav": {
+    "codec": "pcm_s24le",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "duration_s": 14.0,
+    "decoded_samples_per_channel": 672000,
+    "trailing_samples_outside_timeline": 0,
+    "sample_peak": 0.53088439,
+    "sample_peak_dBFS": -5.5,
+    "samples_abs_ge_1": 0,
+    "first_last_10ms_peak": [
+      0.0,
+      0.0
+    ]
+  },
+  "audio_alignment": {
+    "method": "Encoded vs WAV, positive lag means later. Null if no variation.",
+    "full_per_channel": [
+      {
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "peak_normalized": 0.9999797,
+        "zero_lag_normalized": 0.9999797
+      },
+      {
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "peak_normalized": 0.9999792,
+        "zero_lag_normalized": 0.9999792
+      }
+    ],
+    "thirds_loudest_channel": [
+      {
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "peak_normalized": 0.999984,
+        "zero_lag_normalized": 0.999984
+      },
+      {
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "peak_normalized": 0.9999781,
+        "zero_lag_normalized": 0.9999781
+      },
+      {
+        "lag_samples": 0,
+        "lag_ms": 0.0,
+        "peak_normalized": 0.9999762,
+        "zero_lag_normalized": 0.9999762
+      }
+    ]
+  },
+  "ssim": {
+    "reference": "RGB16 PNG via FFmpeg format=yuv420p",
+    "compared": "Silent.mp4",
+    "frames": 336,
+    "mean_Y": 0.9970319,
+    "mean_all": 0.9967483,
+    "minimum_all": 0.995247,
+    "lowest_five_frame_all": [
+      [
+        68,
+        0.995247
+      ],
+      [
+        66,
+        0.995304
+      ],
+      [
+        60,
+        0.995311
+      ],
+      [
+        62,
+        0.99532
+      ],
+      [
+        64,
+        0.995332
+      ]
+    ]
+  }
+}
