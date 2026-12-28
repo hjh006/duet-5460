@@ -1,10 +1,75 @@
 {
-  "version": "4.3.2",
-  "scope": "Separate working directory and fresh processes on the same cloud machine. No second physical machine tested.",
-  "logs": [
-    "STAGE PASS Duet.blend Objects 99 Materials 9 Animation [[1, -3.55696, -2.88167, 1.21056], [58, -2.74051, -4.6297, 2.24124], [135, -1.05358, -8.58069, 4.79207], [191, 2.73043, -7.40698, 3.09711], [246, 4.07471, -4.20182, 1.32154], [306, 3.62321, -8.53574, 2.48466], [336, 2.77298, -9.07002, 2.71962]]",
-    "VSE PASS 336 336 //../04_render/ //../06_audio/Sound.wav"
+  "checks": [
+    {
+      "scene": "S01",
+      "frame": 1,
+      "source_rgb48le_sha256": "711af27ed4abb098ee2c62ffb7f8d266c9df2d729301079c008356fadb23c7fe",
+      "render_rgb48le_sha256": "711af27ed4abb098ee2c62ffb7f8d266c9df2d729301079c008356fadb23c7fe",
+      "match": true
+    },
+    {
+      "scene": "S01",
+      "frame": 48,
+      "source_rgb48le_sha256": "3e501e950e8a9a2b85c84e31e258ff24624e272c760e13e593d6b2a8839d64a1",
+      "render_rgb48le_sha256": "3e501e950e8a9a2b85c84e31e258ff24624e272c760e13e593d6b2a8839d64a1",
+      "match": true
+    },
+    {
+      "scene": "S01",
+      "frame": 96,
+      "source_rgb48le_sha256": "c3ead2cede8671c4bda4fa8b726c99f52379d7e9888464cf0a40e03532c4d4fa",
+      "render_rgb48le_sha256": "c3ead2cede8671c4bda4fa8b726c99f52379d7e9888464cf0a40e03532c4d4fa",
+      "match": true
+    },
+    {
+      "scene": "S02",
+      "frame": 97,
+      "source_rgb48le_sha256": "60465ba2cd3b201b7377848362c6f0a5327de26f94f44147e53c2e7f08716b29",
+      "render_rgb48le_sha256": "60465ba2cd3b201b7377848362c6f0a5327de26f94f44147e53c2e7f08716b29",
+      "match": true
+    },
+    {
+      "scene": "S02",
+      "frame": 156,
+      "source_rgb48le_sha256": "1f07baf324ab781644329e3c362468c543aa8603e9e617da90e71b682b6d9889",
+      "render_rgb48le_sha256": "1f07baf324ab781644329e3c362468c543aa8603e9e617da90e71b682b6d9889",
+      "match": true
+    },
+    {
+      "scene": "S02",
+      "frame": 216,
+      "source_rgb48le_sha256": "aec383fa7c753bb5e9bddcb7ba17c06ed40ba9d03d4d1c6eaf3dfa75703d382b",
+      "render_rgb48le_sha256": "aec383fa7c753bb5e9bddcb7ba17c06ed40ba9d03d4d1c6eaf3dfa75703d382b",
+      "match": true
+    },
+    {
+      "scene": "S03",
+      "frame": 217,
+      "source_rgb48le_sha256": "2d6b5e54c303b217babc75ac9195210b26b2973ee16a2b51a12ccc6d995fd34f",
+      "render_rgb48le_sha256": "2d6b5e54c303b217babc75ac9195210b26b2973ee16a2b51a12ccc6d995fd34f",
+      "match": true
+    },
+    {
+      "scene": "S03",
+      "frame": 276,
+      "source_rgb48le_sha256": "541ccf383699e9dad15acd4140b77ce4ad152ba793878725e8106b4f9489f90e",
+      "render_rgb48le_sha256": "541ccf383699e9dad15acd4140b77ce4ad152ba793878725e8106b4f9489f90e",
+      "match": true
+    },
+    {
+      "scene": "S03",
+      "frame": 336,
+      "source_rgb48le_sha256": "c96c68aeea835453d90f3d2e6f1bf1e097fe35832d2f99f02728afebafeb4e25",
+      "render_rgb48le_sha256": "c96c68aeea835453d90f3d2e6f1bf1e097fe35832d2f99f02728afebafeb4e25",
+      "match": true
+    }
   ],
-  "frame": 168,
-  "rgb48le_equal": true
+  "engine": "Cycles CPU",
+  "version": "4.3.2",
+  "scope": "Fresh processes and staging directory, same machine. Frame inputs hard-linked; Blender files and WAV copied.",
+  "vse": [
+    "VSE_PASS S01 1 96 //../04_render/S01/",
+    "VSE_PASS S02 97 216 //../04_render/S02/",
+    "VSE_PASS S03 217 336 //../04_render/S03/"
+  ]
 }

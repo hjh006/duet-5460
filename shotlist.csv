@@ -1,2 +1,4 @@
 ﻿shot_id,first_frame,last_frame_inclusive,fps,seconds,resolution,camera,master,subject,movement,audio
-S01,1,336,24,14.000,1280x720,Orbit / 64 mm,04_render/F_%04d.png,无线耳机,从触控圆盘走向双耳与充电盒，回看塞头、触点及磨砂内衬。,06_audio/Sound.wav
+S01,1,96,24,4,1280x720,Orbit,04_render/S01/F_%04d.png,无线耳机,掠过近侧耳机及打开的仓盖，展示内盖、铰接和两段金色接合边。未演示仓盖开合。,06_audio/Sound.wav
+S02,97,216,24,5,1280x720,Orbit.001,04_render/S02/F_%04d.png,无线耳机,镜头拉开至双耳和充电盒，展示耳柄纵向拾音开孔和格栅，不展示拆机结构。,06_audio/Sound.wav
+S03,217,336,24,5,1280x720,Orbit.002,04_render/S03/F_%04d.png,无线耳机,另一侧耳机外壳扫光，随后退至完整产品主视觉。,06_audio/Sound.wav
