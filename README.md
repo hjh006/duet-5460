@@ -1,3 +1,5 @@
+**#5460 · [从此处核对 V2 的清单、权属、逐镜预览与复验数据](evidence-v2/README.md)**　[直接看时间线](https://github.com/hjh006/duet-5460/releases/download/v2.0.0/Duet-5460-V2-Timeline.jpg)。请以 V2 发行附件为准，旧版文件保留供回溯。
+
 # 最新交付：V2（2026-12-30）
 
 **请以 [V2.0.0 正式发布及全部20个附件](https://github.com/hjh006/duet-5460/releases/tag/v2.0.0) 为主要验收版本。** V2 为高精度返工版本，336帧；20个远程附件的文件大小及 SHA-256 与本地一致，完整包397/397校验通过。下载 Suite.zip 及14个 Frames 分卷，解压到同一空目录，详见 [V2-DELIVERY.md](V2-DELIVERY.md)。

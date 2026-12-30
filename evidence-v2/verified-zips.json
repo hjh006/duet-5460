@@ -1,0 +1,133 @@
+{
+  "suite": "Duet-5460-V2-Suite.zip",
+  "sha256": "48f3be9cfbb755f305dfb010db5b354d97427de9186f8d138ee294c5bbbb00c5",
+  "bytes": 23012268,
+  "frames": [
+    {
+      "name": "Duet-5460-V2-Frames-0001-0024.zip",
+      "sha256": "30e35d9588c7a36910f80bc9c29d8d22aa8d4ca624ad6d8615476ff9306a43f0",
+      "bytes": 81083309,
+      "first": 1,
+      "last": 24,
+      "count": 24,
+      "seconds": 15.11
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0025-0048.zip",
+      "sha256": "8536062fcc645ddb9c27e7ada36915431eb425dc35678838e95532fc885dab58",
+      "bytes": 82112063,
+      "first": 25,
+      "last": 48,
+      "count": 24,
+      "seconds": 15.82
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0049-0072.zip",
+      "sha256": "24cfdc07e69960b72dbf467db1224a93f87dda207a25664e18dcfb21ed87756e",
+      "bytes": 80785029,
+      "first": 49,
+      "last": 72,
+      "count": 24,
+      "seconds": 14.16
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0073-0096.zip",
+      "sha256": "e53b5baeaecf3baa2a17e28ad6fa79860a3971630885ab6894b39f11f7910c44",
+      "bytes": 77768069,
+      "first": 73,
+      "last": 96,
+      "count": 24,
+      "seconds": 16.0
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0097-0120.zip",
+      "sha256": "8dfabce6b4094e55eb5c395d9396cee1e30f7a527338b24eecda7e00a56d6fe9",
+      "bytes": 74814000,
+      "first": 97,
+      "last": 120,
+      "count": 24,
+      "seconds": 15.01
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0121-0144.zip",
+      "sha256": "3a7148c51fabda151579ae26b085e103734e430a3d76da3a5da6037c96316663",
+      "bytes": 72975584,
+      "first": 121,
+      "last": 144,
+      "count": 24,
+      "seconds": 13.57
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0145-0168.zip",
+      "sha256": "97ca697e4c783ccd7374bffe008fc649af7b862aa9e83d975c6f988d9154e4ce",
+      "bytes": 73775501,
+      "first": 145,
+      "last": 168,
+      "count": 24,
+      "seconds": 13.68
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0169-0192.zip",
+      "sha256": "7b368c5a8266050c7d4934ddf7444728739e8827e6f4b91ac89dd2e2d693f05f",
+      "bytes": 74145782,
+      "first": 169,
+      "last": 192,
+      "count": 24,
+      "seconds": 15.62
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0193-0216.zip",
+      "sha256": "74bae8f149aacc8fffbb345e2ed73fa99cfd0358393b7560facdaa437b1f1164",
+      "bytes": 72803784,
+      "first": 193,
+      "last": 216,
+      "count": 24,
+      "seconds": 13.08
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0217-0240.zip",
+      "sha256": "31f7aebdf0473234c2e2ba0e34159d5ae8e6bb6c89617894ca2fc99a9b30c3b3",
+      "bytes": 72917512,
+      "first": 217,
+      "last": 240,
+      "count": 24,
+      "seconds": 14.36
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0241-0264.zip",
+      "sha256": "c63dc89e2d399ddce667fefc91551e0e09149cf0d457fb2cc0ccaac3616038ce",
+      "bytes": 73163070,
+      "first": 241,
+      "last": 264,
+      "count": 24,
+      "seconds": 15.03
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0265-0288.zip",
+      "sha256": "5e164c16ddf87fea85fa3e8f00e8be43fc4ca04fea14d7ec649b23a8a4fb25d8",
+      "bytes": 70721034,
+      "first": 265,
+      "last": 288,
+      "count": 24,
+      "seconds": 11.85
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0289-0312.zip",
+      "sha256": "81b5beaa221a2a78201d3f074dff99810ba3a32560cf66142a10b9fda3cc1b7b",
+      "bytes": 70598112,
+      "first": 289,
+      "last": 312,
+      "count": 24,
+      "seconds": 16.06
+    },
+    {
+      "name": "Duet-5460-V2-Frames-0313-0336.zip",
+      "sha256": "817e81005b5892aae8840583c17945f3be8efdf87401275042f9cff38cc937ca",
+      "bytes": 70747512,
+      "first": 313,
+      "last": 336,
+      "count": 24,
+      "seconds": 14.07
+    }
+  ]
+}

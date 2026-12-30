@@ -1,0 +1,4 @@
+shot,first,last_inclusive,duration_s,action,camera,render,review,rerender_frames
+S01,1,96,4.0,S01 镜头掠过近侧耳机和打开的充电盒，沿盒盖接缝带出内盖与铰接处。,Orbit,04_render/S01/F_####.png,08_preview/S01/Preview.mp4,1 48 96
+S02,97,216,5.0,S02 从前侧双耳全貌转向另一侧，可见耳柄上的纵向拾音孔与网罩。,Orbit.001,04_render/S02/F_####.png,08_preview/S02/Preview.mp4,97 156 216
+S03,217,336,5.0,S03 环绕至另一侧耳机，让反光沿外壳移动，再拉远展示双耳与充电盒全貌。,Orbit.002,04_render/S03/F_####.png,08_preview/S03/Preview.mp4,217 276 336
